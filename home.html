@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Rádio KAKAROTO - A Voz Mais Forte do Universo! | Home</title>
+    <meta name="description"
+        content="Site oficial da Rádio KAKAROTO. Ouça o stream ao vivo em 1 clique e confira nossa programação, locutores e notícias.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="icon" type="image/png" href="fotos/logo.png">
+</head>
+
+<body>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="fotos/logo.png" alt="Logotipo da Rádio Kakaroto" width="180">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="programacao.html">Programação</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="locutores.html">Locutores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="podcasts.html">Podcasts</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Notícias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">Contato</a>
+                    </li>
+                </ul>
+
+                <a href="#player-ao-vivo" class="btn btn-warning fw-bold ms-lg-3">
+                    <i class="bi bi-play-circle-fill me-1"></i> Ouvir Agora
+                </a>
+            </div>
+        </div>
+    </nav>
+</header>
+<main>
+
+    <section id="player-ao-vivo" class="bg-light py-4 border-top border-bottom">
+        <div class="container">
+            <h2 class="h4 text-center mb-3 fw-bold">
+                <i class="bi bi-play-circle-fill me-2 text-warning"></i> Sintonize Agora
+            </h2>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <audio class="w-100" controls preload="none">
+                        <source src="musicas/sol.mp3" type="audio/mpeg">
+
+                        Seu navegador não suporta o elemento de áudio.
+                        <a href="musicas/sol.mp3" class="text-decoration-none">Ouça
+                            aqui</a>.
+                    </audio>
+                </div>
+            </div>
+
+            <p class="text-center mt-3 text-muted small">
+                O player inicia após o seu clique.
+            </p>
+        </div>
+        <section class="container py-5">
+            <h2 class="text-center mb-4 fw-bold">Programação do Dia</h2>
+            <div class="row">
+                <div class="col-12">
+                    <ul class="nav nav-pills justify-content-center mb-4" id="programacao-tab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="segunda-tab" data-bs-toggle="pill"
+                                data-bs-target="#segunda" type="button" role="tab" aria-controls="segunda"
+                                aria-selected="true">Hoje</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="terca-tab" data-bs-toggle="pill" data-bs-target="#terca"
+                                type="button" role="tab" aria-controls="terca" aria-selected="false">Terça</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="quarta-tab" data-bs-toggle="pill" data-bs-target="#quarta"
+                                type="button" role="tab" aria-controls="quarta" aria-selected="false">Quarta</button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content" id="programacao-tabContent">
+                        <div class="tab-pane fade show active" id="segunda" role="tabpanel"
+                            aria-labelledby="segunda-tab">
+                            <div class="list-group">
+                                <a href="#"
+                                    class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h5 class="mb-1">Bom Dia Kakaroto!</h5>
+                                        <small class="text-muted">6h - 9h</small>
+                                    </div>
+                                    <span class="badge bg-warning text-dark rounded-pill">Ao Vivo</span>
+                                </a>
+                                <a href="#"
+                                    class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h5 class="mb-1">Notícias de todo o Brasil</h5>
+                                        <small class="text-muted">9h - 11h</small>
+                                    </div>
+                                </a>
+                                <a href="#"
+                                    class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h5 class="mb-1">Tarde com o Sr. Kaio</h5>
+                                        <small class="text-muted">13h - 16h</small>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="terca" role="tabpanel" aria-labelledby="terca-tab">
+                            <p class="text-center text-muted p-5">Programação de terça-feira...</p>
+                        </div>
+
+                        <div class="tab-pane fade" id="quarta" role="tabpanel" aria-labelledby="quarta-tab">
+                            <p class="text-center text-muted p-5">Programação de quarta-feira...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="programacao.html" class="btn btn-outline-dark">
+                    <i class="bi bi-clock me-2"></i> Ver Programação Completa
+                </a>
+            </div>
+
+            <section class="container py-5">
+                <h2 class="text-center mb-4 fw-bold">Nossos Locutores</h2>
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="fotos/dyel.png" class="card-img-top" alt="Foto do primeiro locutor Dyel.">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Dyel Caxtro</h5>
+                                <p class="card-text text-muted">O Príncipe dos Saiyajins traz as notícias mais quentes
+                                    do universo, sem rodeios!</p>
+                                <div class="d-flex justify-content-center">
+                                    <a href="https://x.com/AdielsonOlive17" target="_blank" class="text-dark mx-2"
+                                        aria-label="Twitter de Vegeta"><i class="bi bi-twitter fs-4"></i></a>
+
+                                    <a href="https://www.instagram.com/_dyelcaxtro/" target="_blank"
+                                        class="text-dark mx-2" aria-label="Instagram do adielson"><i
+                                            class="bi bi-instagram fs-4"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="fotos/celso.jpeg" class="card-img-top"
+                                alt="Foto do segundo locutor Celso portiolli">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">celso Portiolli</h5>
+                                <p class="card-text text-muted">Apresentador de TV aos finais de semana,
+                                    e locutor durante a semana. Celso compartilha
+                                    conhecimento e boa música.</p>
+                                <div class="d-flex justify-content-center">
+                                    <a href="https://x.com/celsoportiolli" target="_blank" class="text-dark mx-2"
+                                        aria-label="Twitter de Gohan"><i class="bi bi-twitter fs-4"></i></a>
+                                    <a href="https://www.instagram.com/celsoportiolli/" target="_blank"
+                                        class="text-dark mx-2" aria-label="Instagram do Celso portiolli"><i
+                                            class="bi bi-instagram fs-4"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="fotos/ratinho.jpeg" class="card-img-top" alt="Foto do terceiro locutor, ratinho">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Ratinho</h5>
+                                <p class="card-text text-muted">A calma e a sabedoria em forma de locução. Apresenta o
+                                    programa de debates.</p>
+                                <div class="d-flex justify-content-center">
+                                    <a href="https://x.com/ratinhodosbt" target="_blank" class="text-dark mx-2"
+                                        aria-label="Twitter de Piccolo"><i class="bi bi-twitter fs-4"></i></a>
+                                    <a href="https://www.instagram.com/oratinho/" target="_blank" class="text-dark mx-2"
+                                        aria-label="Instagram de ratinho"><i class="bi bi-instagram fs-4"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="locutores.html" class="btn btn-outline-dark">
+                        <i class="bi bi-people-fill me-2"></i> Conheça todos os Locutores
+                    </a>
+                </div>
+            </section>
+            <section class="container py-5 bg-light">
+                <h2 class="text-center mb-4 fw-bold">Últimas Notícias</h2>
+                <div id="newsCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="card shadow-sm border-0">
+                                <div class="row g-0">
+                                    <div class="col-md-4">
+                                        <img src="fotos/studio.jpeg" class="img-fluid rounded-start h-100"
+                                            alt="Imagem da primeira noticia, mostra o studio da radio">
+                                    </div>
+                                    <div class="col-md-8">
+                                        <div class="card-body">
+                                            <h5 class="card-title fw-bold">Festival de Música em São Paulo</h5>
+                                            <p class="card-text text-muted">A Rádio Kakaroto cobriu o evento que agitou
+                                                a grande São Paulo. Bandas de toda a galáxia se apresentaram...</p>
+                                            <a href="noticias.html"
+                                                class="stretched-link text-decoration-none fw-bold">Leia mais <i
+                                                    class="bi bi-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="card shadow-sm border-0">
+                                <div class="row g-0">
+                                    <div class="col-md-4">
+                                        <img src="fotos/noticia.jpeg" class="img-fluid rounded-start h-100"
+                                            alt="Imagem de um microfone da radio, ilustrando novas programações">
+                                    </div>
+                                    <div class="col-md-8">
+                                        <div class="card-body">
+                                            <h5 class="card-title fw-bold">Rádio Kakaroto Anuncia Nova Programação</h5>
+                                            <p class="card-text text-muted">A partir de segunda-feira, a grade de
+                                                programação será totalmente reformulada com novos programas e
+                                                locutores...</p>
+                                            <a href="noticias.html"
+                                                class="stretched-link text-decoration-none fw-bold">Leia mais <i
+                                                    class="bi bi-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#newsCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#newsCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Próximo</span>
+                    </button>
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="noticias.html" class="btn btn-outline-dark">
+                        <i class="bi bi-newspaper me-2"></i> Ver todas as Notícias
+                    </a>
+                </div>
+            </section>
+        </section>
+
+    </section>
+    <section class="p-5 text-center bg-dark text-white shadow-lg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h1 class="display-3 fw-bold mb-4">
+                        Rádio KAKAROTO: A Voz Mais Forte do Universo!
+                    </h1>
+
+                    <p class="lead mb-4">
+                        Sua dose diária de entretenimento, informação e a melhor seleção musical. Conecte-se com a gente
+                        e ouça o stream ao vivo.
+                    </p>
+
+                    <a href="#player-ao-vivo" class="btn btn-warning btn-lg fw-bold me-2 mb-2">
+                        <i class="bi bi-volume-up-fill me-2"></i> OUÇA AGORA AO VIVO!
+                    </a>
+
+                    <a href="programacao.html" class="btn btn-outline-light btn-lg mb-2">
+                        <i class="bi bi-calendar-week me-2"></i> Programação Semanal
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+
+    </section>
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">RÁDIO KAKAROTO</h5>
+                    <p>A Voz Mais Forte do Universo.</p>
+                    <p class="mb-0">Contato: <a href="mailto:contato@radiokakaroto.com"
+                            class="text-white text-decoration-none">contato@radiokakaroto.com</a></p>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">Navegação</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="programacao.html" class="text-white text-decoration-none">Programação</a></li>
+                        <li><a href="noticias.html" class="text-white text-decoration-none">Notícias</a></li>
+                        <li><a href="locutores.html" class="text-white text-decoration-none">Locutores</a></li>
+                        <li><a href="podcasts.html" class="text-white text-decoration-none">Podcasts</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">Informações</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="sobre.html" class="text-white text-decoration-none">Sobre a Rádio</a></li>
+                        <li><a href="politica-privacidade.html" class="text-white text-decoration-none">Política de
+                                Privacidade</a></li>
+                        <li><a href="contato.html" class="text-white text-decoration-none">Fale Conosco</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="my-3 text-secondary">
+
+            <div class="row">
+                <div class="col-12 text-center">
+                    <small>&copy; 2025 Rádio KAKAROTO Comunicação Ltda. Todos os direitos reservados.</small>
+                </div>
+            </div>
+        </div>
+    </footer>
